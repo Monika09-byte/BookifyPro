@@ -1,0 +1,1 @@
+// username|passwordHash|isAdmin(1/0)|fullName|email
